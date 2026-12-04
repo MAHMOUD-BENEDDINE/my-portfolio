@@ -1,0 +1,24 @@
+{
+  "name": "Mahmoud Beneddine | Portfolio",
+  "short_name": "Mahmoud Beneddine",
+  "icons": [
+    {
+      "src": "/stained-glass-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#171717",
+  "background_color": "#171717",
+  "display": "standalone"
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://my-portfolio-omega-rose-api8pfmmrv.vercel.app/sitemap.xml
