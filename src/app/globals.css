@@ -49,6 +49,12 @@
   opacity: 0.05;
 }
 
+@media (max-width: 767px) {
+  .ambient-orb {
+    opacity: 0.025;
+  }
+}
+
 :root[data-theme="light"] [class*="text-terracotta-"],
 :root[data-theme="light"] [class*="text-sage-"] {
   color: rgb(var(--emerald-rgb)) !important;
