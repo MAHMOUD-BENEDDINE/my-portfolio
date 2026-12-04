@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://my-portfolio-omega-rose-api8pfmmrv.vercel.app/sitemap.xml
+Sitemap: https://my-portfolio.mahmoud-beneddine.workers.dev/sitemap.xml
