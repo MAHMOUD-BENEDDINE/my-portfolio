@@ -5,7 +5,7 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const jetbrainsMono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono" });
 
-const SITE_URL = "https://portfolio.mahmoud-beneddine.workers.dev";
+const SITE_URL = "https://my-portfolio.mahmoud-beneddine.workers.dev";
 const SITE_TITLE = "Mahmoud Beneddine | Computer Science Student";
 const SITE_DESCRIPTION =
   "Portfolio of Mahmoud Beneddine, a Computer Science Engineering student at Université Moulay Tahar de Saïda, focused on algorithms, backend foundations, Artificial Intelligence, and software engineering.";
